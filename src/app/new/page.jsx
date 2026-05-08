@@ -39,8 +39,6 @@ if(res.success){
     redirect('/users')
 }
     }
-
-
     return (
         <div>
             <h2>users page</h2>
