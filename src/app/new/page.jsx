@@ -12,11 +12,9 @@ import {
     TextArea,
     TextField,
 } from "@heroui/react";
-import { redirect } from "next/navigation";
-
+import { redirect } from "next/navigation"; 
 
 const UsersNewPage = () => {
-
     const onSubmit = async (e) => {
         e.preventDefault();
 
